@@ -26,51 +26,39 @@ I'm also passionate about cybersecurity, ethical hacking, penetration testing, a
 - 🤖 **AI & Automation:** Integrating intelligent features into practical software solutions.
 - 🌐 **Additional Technologies:** JavaScript, TypeScript, React and Node.js.
 
-## 🛠️ Technical Skills
 
-**Programming Languages**
-
-
-
-\
-
-
-**Backend Development**
-
-
-\
-
-
-**Databases**
-
-
-
-\
-
-
-**Frontend & Additional Technologies**
-
-
-
-\
-
-
-**Development Tools & Platforms**
-
-
-
-
-\
-
-
----
 
 ## 🔐 Cybersecurity
 
 I'm actively developing my cybersecurity skills through practical labs, hands-on exercises and security learning.
 
 **Areas of Interest:**
+## 🛠️ Technical Skills
 
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,ts,php" />
+</p>
+
+### Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=django,nodejs" />
+</p>
+
+### Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,supabase,firebase" />
+</p>
+
+### Frontend & Additional Technologies
+<p>
+  <img src="https://skillicons.dev/icons?i=react,html,css,flutter" />
+</p>
+
+### Development Tools & Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,linux,vercel,cloudflare,figma" />
+</p>
 - Ethical Hacking & Penetration Testing
 - Web Application Security
 - Network Security Fundamentals
