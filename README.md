@@ -43,6 +43,8 @@ I'm actively developing my cybersecurity skills through practical labs, hands-on
 ![Python](https://skillicons.dev/icons?i=python)
 ![JavaScript](https://skillicons.dev/icons?i=js)
 ![PHP](https://skillicons.dev/icons?i=php)
+![HTML](https://skillicons.dev/icons?i=html)
+
 
 ### Backend Development
 
