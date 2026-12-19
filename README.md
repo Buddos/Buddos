@@ -127,7 +127,7 @@ I'm actively developing my cybersecurity skills through practical labs, hands-on
 ## 🌐 Connect With Me
 
 <p align="center">
-  <a href="www.linkedin.com/in/
+  <a href="https://linkedin.com/in/
 bonface-mwongera-324218404
 ">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
