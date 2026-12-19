@@ -12,6 +12,10 @@
   <br>
   Backend Developer | Python & Django | Cybersecurity
 </p>
+  Computer Science Student @ Egerton University
+  <br>
+  Backend Developer | Python & Django | Cybersecurity
+</p>
 
 ## 💫 About Me
 
