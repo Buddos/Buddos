@@ -4,7 +4,7 @@
 <h1 align="center">👋 Hi, I'm Bonface Mwongera</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Bonface+Mwongera;Python+%26+Django+Backend+Developer;Cybersecurity+Enthusiast;Building+Secure+Web+Applications;Turning+Ideas+Into+Working+Systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Bonface+Mwongera;Python+%26+Django+Backend+Developer;Cybersecurity+Pentesting Practitioner;Building+Secure+Web+Applications;Turning+Ideas+Into+Working+Systems" alt="Typing SVG" />
 </p>
 
 <p align="center">
