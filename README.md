@@ -40,29 +40,33 @@ I'm actively developing my cybersecurity skills through practical labs, hands-on
 
 ### Programming Languages
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,js,ts,php](https://skillicons.dev/icons?i=python,js,ts,php)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,js,ts,php](https://skillicons.dev/icons?i=python,js,ts,php)" />
+\</p>
 
 ### Backend Development
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=django,nodejs](https://skillicons.dev/icons?i=django,nodejs)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=django,nodejs](https://skillicons.dev/icons?i=django,nodejs)" />
+\</p>
 
 ### Databases
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=postgres,mysql,supabase,firebase](https://skillicons.dev/icons?i=postgres,mysql,supabase,firebase)" /> \</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mysql,supabase,firebase](https://skillicons.dev/icons?i=postgres,mysql,supabase,firebase)" />
+\</p>
 
 ### Frontend & Additional Technologies
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=react,html,css,flutter](https://skillicons.dev/icons?i=react,html,css,flutter)" /> \</p>
-
-### Cybersecurity & Penetration Testing Tools
-
-
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,html,css,flutter](https://skillicons.dev/icons?i=react,html,css,flutter)" />
+\</p>
 
 ### Development Tools & Platforms
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,linux,vercel,cloudflare,figma](https://skillicons.dev/icons?i=git,github,linux,vercel,cloudflare,figma)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,linux,vercel,cloudflare,figma](https://skillicons.dev/icons?i=git,github,linux,vercel,cloudflare,figma)" /> \</p>
+
+
 
 - Ethical Hacking & Penetration Testing
 - Web Application Security
