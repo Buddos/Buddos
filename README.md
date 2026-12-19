@@ -33,7 +33,8 @@ I'm also passionate about cybersecurity, ethical hacking, penetration testing, a
 I'm actively developing my cybersecurity skills through practical labs, hands-on exercises and security learning.
 
 **Areas of Interest:**
-## 🛠️ Technical Skills
+
+
 
 ## 🛠️ Technical Skills
 
@@ -47,9 +48,7 @@ I'm actively developing my cybersecurity skills through practical labs, hands-on
 
 ### Databases
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mysql,supabase,firebase](https://skillicons.dev/icons?i=postgres,mysql,supabase,firebase)" />
-\</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=postgres,mysql,supabase,firebase](https://skillicons.dev/icons?i=postgres,mysql,supabase,firebase)" /> \</p>
 
 ### Frontend & Additional Technologies
 
@@ -57,7 +56,7 @@ I'm actively developing my cybersecurity skills through practical labs, hands-on
 
 ### Cybersecurity & Penetration Testing Tools
 
-\<p>   \<img src="[https://img.shields.io/badge/Nmap-Network%20Scanning-4682B4?style=for-the-badge&logo=linux&logoColor=white](https://img.shields.io/badge/Nmap-Network%20Scanning-4682B4?style=for-the-badge\&logo=linux\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Burp%20Suite-Web%20Security-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white](https://img.shields.io/badge/Burp%20Suite-Web%20Security-FF6633?style=for-the-badge\&logo=burpsuite\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/John%20the%20Ripper-Password%20Auditing-555555?style=for-the-badge](https://img.shields.io/badge/John%20the%20Ripper-Password%20Auditing-555555?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Wireshark-Network%20Analysis-1679A7?style=for-the-badge&logo=wireshark&logoColor=white](https://img.shields.io/badge/Wireshark-Network%20Analysis-1679A7?style=for-the-badge\&logo=wireshark\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Hydra-Authentication%20Testing-8B0000?style=for-the-badge](https://img.shields.io/badge/Hydra-Authentication%20Testing-8B0000?style=for-the-badge)" /> \</p>
+
 
 ### Development Tools & Platforms
 
