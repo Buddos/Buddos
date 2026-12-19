@@ -1,3 +1,9 @@
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://demolab.com" alt="Typing SVG" />
+  </a>
+</div>
+
 # 💫 About Me:
 # Hi, I'm Bonface Mwongera 👋
 
