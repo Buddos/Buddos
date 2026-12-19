@@ -40,32 +40,46 @@ I'm actively developing my cybersecurity skills through practical labs, hands-on
 
 ### Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,js,ts,php](https://skillicons.dev/icons?i=python,js,ts,php)" />
-\</p>
+![Python](https://skillicons.dev/icons?i=python)
+![JavaScript](https://skillicons.dev/icons?i=js)
+![TypeScript](https://skillicons.dev/icons?i=ts)
+![PHP](https://skillicons.dev/icons?i=php)
 
 ### Backend Development
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=django,nodejs](https://skillicons.dev/icons?i=django,nodejs)" />
-\</p>
+![Django](https://skillicons.dev/icons?i=django)
+![Node.js](https://skillicons.dev/icons?i=nodejs)
 
 ### Databases
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mysql,supabase,firebase](https://skillicons.dev/icons?i=postgres,mysql,supabase,firebase)" />
-\</p>
+![PostgreSQL](https://skillicons.dev/icons?i=postgres)
+![MySQL](https://skillicons.dev/icons?i=mysql)
+![Supabase](https://skillicons.dev/icons?i=supabase)
+![Firebase](https://skillicons.dev/icons?i=firebase)
 
 ### Frontend & Additional Technologies
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=react,html,css,flutter](https://skillicons.dev/icons?i=react,html,css,flutter)" />
-\</p>
+![React](https://skillicons.dev/icons?i=react)
+![HTML](https://skillicons.dev/icons?i=html)
+![CSS](https://skillicons.dev/icons?i=css)
+![Flutter](https://skillicons.dev/icons?i=flutter)
+
+### Cybersecurity & Penetration Testing Tools
+
+![Nmap](https://img.shields.io/badge/Nmap-Network_Scanning-4682B4?style=for-the-badge&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/Burp_Suite-Web_Security-FF6633?style=for-the-badge&logoColor=white)
+![John the Ripper](https://img.shields.io/badge/John_the_Ripper-Password_Auditing-555555?style=for-the-badge)
+![Wireshark](https://img.shields.io/badge/Wireshark-Network_Analysis-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
+![Hydra](https://img.shields.io/badge/Hydra-Authentication_Testing-8B0000?style=for-the-badge)
 
 ### Development Tools & Platforms
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,linux,vercel,cloudflare,figma](https://skillicons.dev/icons?i=git,github,linux,vercel,cloudflare,figma)" /> \</p>
-
+![Git](https://skillicons.dev/icons?i=git)
+![GitHub](https://skillicons.dev/icons?i=github)
+![Linux](https://skillicons.dev/icons?i=linux)
+![Vercel](https://skillicons.dev/icons?i=vercel)
+![Cloudflare](https://skillicons.dev/icons?i=cloudflare)
+![Figma](https://skillicons.dev/icons?i=figma)
 
 
 - Ethical Hacking & Penetration Testing
