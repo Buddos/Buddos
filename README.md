@@ -1,5 +1,31 @@
 # 💫 About Me:
-I am Passionate about Frontend Developer<br>Cybersecurity(Pentesting) practitioner<br>AI And Automation Enthusiast
+# Hi, I'm Bonface Mwongera 👋
+
+Computer Science student at Egerton University, building secure web applications and sharpening my offensive and defensive security skills.
+
+- 🐍 **Python & Django developer**: full-stack apps with authentication, databases and clean UIs
+- 🔐 **Cybersecurity practitioner**: ethical hacking and penetration testing practice on TryHackMe and self-directed labs
+- 🤖 **AI & automation enthusiast**: building tools that automate everyday business tasks
+- 🌐 **Frontend**: React, TypeScript, responsive design
+
+## 🚀 Featured Projects
+| Project | Description | Stack |
+|---|---|---|
+| [Zenalyze](https://github.com/Buddos/zenalyze) | Mental health and wellness platform | Django, Python |
+| [SmartBiz AI](https://github.com/Buddos/smartbiz-Ai) | AI business assistant for small businesses | Django, Python, JS |
+| Zena AI | AI-driven web app | React, TypeScript |
+| [Dashing](https://github.com/Buddos/Dashing) | E-commerce platform with auth and orders | Node.js, MySQL, TS |
+| [BonnieInfratech](https://github.com/Buddos/bonnieinfratech) | Corporate website for an IT company | HTML, CSS, JS |
+
+## 🔐 Security Learning
+- TryHackMe (ethical hacking and pentesting rooms)
+- Cisco Ethical Hacking and Cisco Python Programming
+
+## 🛠️ Tech Stack
+Python · Django · JavaScript · TypeScript · React · Node.js · MySQL · Git
+
+## 📫 Contact
+[LinkedIn](https://www.linkedin.com/in/bonface-mwongera) · [Portfolio](https://bonface-mwongera.vercel.app) · bonifacemwongera02@gmail.com
 
 
 ## 🌐 Socials:
