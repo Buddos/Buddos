@@ -20,9 +20,9 @@ I specialize in building backend systems using **Python and Django**, designing 
 
 I'm also passionate about cybersecurity, ethical hacking, penetration testing, and understanding how systems can be exploited, secured, and improved.
 
-- 🐍 **Backend Development:** Python, Django, REST APIs, authentication and database architecture.
+- 🐍 **Backend Development:** Python, Django, REST APIs, authentication.
 - 🔐 **Cybersecurity:** Ethical hacking, penetration testing, Linux and web application security.
-- 🗄️ **Database Engineering:** PostgreSQL, MySQL, Supabase and Firebase.
+- 🗄️ **Database Engineering:** PostgreSQL, Supabase.
 - 🤖 **AI & Automation:** Integrating intelligent features into practical software solutions.
 - 🌐 **Additional Technologies:** JavaScript, TypeScript, React and Node.js.
 
